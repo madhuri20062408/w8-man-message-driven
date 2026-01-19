@@ -1,0 +1,31 @@
+{
+    "name": "consumer-service",
+    "version": "1.0.0",
+    "description": "Event Consumer Service",
+    "main": "dist/index.js",
+    "scripts": {
+        "start": "node dist/index.js",
+        "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+        "build": "tsc",
+        "test": "jest"
+    },
+    "dependencies": {
+        "amqplib": "^0.10.3",
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "mysql2": "^3.6.5",
+        "pino": "^8.17.1"
+    },
+    "devDependencies": {
+        "@types/amqplib": "^0.10.4",
+        "@types/express": "^4.17.25",
+        "@types/jest": "^29.5.11",
+        "@types/node": "^20.10.4",
+        "@types/supertest": "^6.0.2",
+        "jest": "^29.7.0",
+        "supertest": "^6.3.3",
+        "ts-jest": "^29.1.1",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.3.3"
+    }
+}
